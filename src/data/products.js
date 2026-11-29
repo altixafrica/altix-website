@@ -1,0 +1,42 @@
+export const products = [
+  {
+    name: 'Altix Manager',
+    category: 'Business management',
+    status: 'Live',
+    description: 'A practical workspace for businesses to manage products, orders, inventory and customer relationships.',
+    href: '#contact',
+    number: '01',
+  },
+  {
+    name: 'DocuChat',
+    category: 'AI & productivity',
+    status: 'Live',
+    description: 'An AI-powered document experience that helps people interact with and understand their documents.',
+    href: 'https://docuchat-7jap.onrender.com',
+    number: '02',
+  },
+  {
+    name: 'Altix Eats',
+    category: 'Commerce & logistics',
+    status: 'In development',
+    description: 'A campus-focused food and convenience delivery experience, starting with student communities.',
+    href: '#contact',
+    number: '03',
+  },
+  {
+    name: 'AltixPay',
+    category: 'Financial technology',
+    status: 'In development',
+    description: 'Payment orchestration and merchant operations tools designed for African businesses.',
+    href: '#contact',
+    number: '04',
+  },
+  {
+    name: 'AltixEdu',
+    category: 'Education technology',
+    status: 'In development',
+    description: 'School management software designed to connect school operations, educators, learners and families.',
+    href: '#contact',
+    number: '05',
+  },
+]

@@ -40,11 +40,10 @@ export default function Footer() {
                 <a key={label} href={href} target="_blank" rel="noreferrer" aria-label={label} title={label} className="rounded-full border border-white/15 p-3 transition hover:border-white/50 hover:bg-white/10"><Icon size={17} /></a>
               ))}
             </div>
-            <p className="mt-5 text-xs leading-6 text-slate-400">Social links are currently the share URLs supplied by Altix and can be replaced with direct profile URLs later.</p>
           </div>
         </div>
         <div className="mt-14 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-400 md:flex-row">
-          <span>© {new Date().getFullYear()} Altix Africa. All rights reserved.</span>
+          <span>© 2027 Altix Africa. All rights reserved.</span>
           <span>Built with purpose. Designed for possibility.</span>
         </div>
       </div>

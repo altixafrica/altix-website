@@ -17,22 +17,38 @@ The live API can save its JSON data file to a **separate private GitHub reposito
 
 1. Create a private repository for the data, such as `yourname/altix-website-data`, and initialize it with a README so its default branch exists.
 2. Create a fine-grained personal access token limited to that repository, with **Contents: Read and write** permission. Keep the token private.
-3. Copy `.env.example` to `.env` and set:
+3. Set these variables in your local `.env` file or your hosting provider's Environment Variables settings:
 
 ```text
 GITHUB_DATA_REPO=yourname/altix-website-data
+GITHUB_TOKEN=your-fine-grained-token
 GITHUB_DATA_FILE=data.json
 GITHUB_DATA_BRANCH=main
-GITHUB_TOKEN=your-fine-grained-token
 ADMIN_EMAIL=your-admin-email
 ADMIN_PASSWORD=a-unique-password-at-least-12-characters
 JWT_SECRET=a-random-secret-at-least-32-characters-long
-CORS_ORIGIN=https://your-live-domain.example
+CORS_ORIGIN=https://altix-website-one.vercel.app
+DATABASE_URL=
 ```
 
-Leave `DATABASE_URL` empty. The first API start creates the JSON file and seeds the initial venture records. Each successful form submission or admin edit makes a commit in the private data repository. Keep the token only in the host's secret/environment settings, never in source code or a public repo.
+| Variable | Required? | What to enter |
+| --- | --- | --- |
+| `GITHUB_DATA_REPO` | Yes for GitHub storage | Private repo in `owner/repository` format, e.g. `yourname/altix-website-data` |
+| `GITHUB_TOKEN` | Yes for GitHub storage | Fine-grained token with access to that repo and **Contents: Read and write** |
+| `GITHUB_DATA_FILE` | No | Data file path in the private repo. Default: `data.json` |
+| `GITHUB_DATA_BRANCH` | No | Branch to write to. Default: `main` |
+| `ADMIN_EMAIL` | Yes in production | Email used to sign in at `/admin/login` |
+| `ADMIN_PASSWORD` | Yes in production | Unique password, at least 12 characters |
+| `JWT_SECRET` | Yes in production | Random secret, at least 32 characters |
+| `CORS_ORIGIN` | For cross-domain API use | Exact public site origin, no trailing slash, e.g. `https://altix-website-one.vercel.app` |
+| `DATABASE_URL` | No with GitHub storage | Leave blank to use GitHub. If set, PostgreSQL is used instead. |
+| `PORT` | No | API port. Defaults to `4000`. |
+
+Leave `DATABASE_URL` empty when using GitHub storage. The first API start creates the JSON file and seeds the initial venture records. Each successful form submission or admin edit makes a commit in the private data repository. Keep the token only in the host's secret/environment settings, never in source code or a public repo. Do not commit your real `.env` file.
 
 GitHub works for a small site with occasional submissions. It is not a full database: each write creates a commit, deleted personal data remains in Git history until history is rewritten, and simultaneous writes or high traffic are not a good fit. Use a proper database if submissions become frequent or need strict retention/deletion controls.
+
+If a password, JWT secret, or GitHub token is shared in a chat or committed file, replace it before deployment. Configure the new values as private environment variables in the hosting provider; never add real credentials to this README or `.env.example`.
 
 ## Docker deployment
 

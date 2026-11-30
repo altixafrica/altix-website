@@ -6,7 +6,9 @@ import { navigation } from '../../data/navigation'
 function Brand() {
   return (
     <Link to="/" className="flex items-center gap-3" aria-label="Altix Africa home">
-      <span className="brand-mark" aria-hidden="true"><span /></span>
+      <span className="brand-mark" aria-hidden="true">
+        <img src="/6092529D-A4AA-4AD0-859B-7C7CD8D2D3F4.WEBP" alt="" />
+      </span>
       <span className="leading-none">
         <span className="block text-[19px] font-extrabold tracking-[-0.07em] text-navy">ALTIX</span>
         <span className="mt-1 block text-[9px] font-bold tracking-[0.28em] text-slate-500">AFRICA</span>

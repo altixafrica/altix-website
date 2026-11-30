@@ -15,7 +15,9 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-3">
-              <span className="brand-mark brand-mark-light"><span /></span>
+              <span className="brand-mark brand-mark-light" aria-hidden="true">
+                <img src="/6092529D-A4AA-4AD0-859B-7C7CD8D2D3F4.WEBP" alt="" />
+              </span>
               <span className="text-xl font-extrabold tracking-[-0.07em]">ALTIX <span className="text-xs tracking-[0.2em] text-slate-400">AFRICA</span></span>
             </div>
             <p className="mt-6 max-w-sm text-sm leading-7 text-slate-300">Possibility, Put to Work. We build technology products and deliver digital solutions that help businesses and people move forward.</p>

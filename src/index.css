@@ -13,12 +13,9 @@ button { font: inherit; }
 .nav-link { color: #475467; font-size: 13px; font-weight: 700; transition: color .2s ease; }
 .nav-link:hover { color: #1747E8; }
 .hero-grid { background-image: radial-gradient(circle at 76% 34%, rgba(23,71,232,.07), transparent 27%), linear-gradient(180deg,#fff 0%,#fff 100%); }
-.brand-mark { position: relative; display: inline-flex; width: 39px; height: 39px; align-items: center; justify-content: center; overflow: hidden; border-radius: 12px; background: #1747E8; }
-.brand-mark::before { content: ''; width: 19px; height: 19px; border: 3px solid white; border-right-color: transparent; border-bottom-color: transparent; transform: rotate(45deg) skew(-7deg,-7deg); }
-.brand-mark span { position: absolute; right: 8px; bottom: 8px; width: 7px; height: 7px; border-radius: 2px; background: white; }
+.brand-mark { position: relative; display: inline-flex; width: 42px; height: 39px; flex: 0 0 42px; overflow: hidden; background: #fff; }
+.brand-mark img { position: absolute; top: -14px; left: -52px; width: 140px; max-width: none; height: auto; }
 .brand-mark-light { background: #fff; }
-.brand-mark-light::before { border-top-color: #1747E8; border-left-color: #1747E8; border-right-color: transparent; border-bottom-color: transparent; }
-.brand-mark-light span { background: #1747E8; }
 .hero-symbol { position: relative; width: 54%; height: 54%; }
 .hero-symbol::before { content: ''; position: absolute; inset: 0; border: 7px solid white; border-right-color: transparent; border-bottom-color: transparent; transform: rotate(45deg) skew(-7deg,-7deg); }
 .hero-symbol span { position: absolute; right: 2%; bottom: 1%; width: 22%; height: 22%; border-radius: 4px; background: white; }

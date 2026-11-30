@@ -13,8 +13,8 @@ button { font: inherit; }
 .nav-link { color: #475467; font-size: 13px; font-weight: 700; transition: color .2s ease; }
 .nav-link:hover { color: #1747E8; }
 .hero-grid { background-image: radial-gradient(circle at 76% 34%, rgba(23,71,232,.07), transparent 27%), linear-gradient(180deg,#fff 0%,#fff 100%); }
-.brand-mark { position: relative; display: inline-flex; width: 42px; height: 39px; flex: 0 0 42px; overflow: hidden; background: #fff; }
-.brand-mark img { position: absolute; top: -14px; left: -52px; width: 140px; max-width: none; height: auto; }
+.brand-mark { position: relative; display: inline-flex; width: 100px; height: 64px; flex: 0 0 100px; overflow: hidden; background: #fff; }
+.brand-mark img { position: absolute; top: -19.5px; left: -50.5px; width: 202px; max-width: none; height: auto; }
 .brand-mark-light { background: #fff; }
 .hero-symbol { position: relative; width: 54%; height: 54%; }
 .hero-symbol::before { content: ''; position: absolute; inset: 0; border: 7px solid white; border-right-color: transparent; border-bottom-color: transparent; transform: rotate(45deg) skew(-7deg,-7deg); }

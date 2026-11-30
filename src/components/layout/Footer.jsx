@@ -18,7 +18,6 @@ export default function Footer() {
               <span className="brand-mark brand-mark-light" aria-hidden="true">
                 <img src="/6092529D-A4AA-4AD0-859B-7C7CD8D2D3F4.WEBP" alt="" />
               </span>
-              <span className="text-xl font-extrabold tracking-[-0.07em]">ALTIX <span className="text-xs tracking-[0.2em] text-slate-400">AFRICA</span></span>
             </div>
             <p className="mt-6 max-w-sm text-sm leading-7 text-slate-300">Possibility, Put to Work. We build technology products and deliver digital solutions that help businesses and people move forward.</p>
             <a className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-blue-300" href={`mailto:${company.email}`}>{company.email} <ArrowUpRight size={15} /></a>
